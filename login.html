@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Fix My Laptop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- MATERIAL DESIGN ICONIC FONT -->
+    <link
+      rel="stylesheet"
+      href="fonts/material-design-iconic-font/css/material-design-iconic-font.min.css"
+    />
+
+    <!-- STYLE CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div
+      class="wrapper"
+      style="background-image: url('assets/images/fix-my-laptop.jpg')"
+    >
+      <div class="inner">
+        <div class="image-holder">
+          <img src="assets/images/laptopdessembled.jpg" alt="" />
+        </div>
+        <form action="controller/auth.php" method="POST">
+          <h3>Login Form</h3>
+
+          <div class="form-wrapper">
+            <input
+              type="email"
+              name="email"
+              placeholder="Email Address"
+              class="form-control"
+              required
+            />
+            <i class="zmdi zmdi-email"></i>
+          </div>
+
+          <div class="form-wrapper">
+            <input
+              type="password"
+              name="password"
+              placeholder="Password"
+              class="form-control"
+              required
+            />
+            <i class="zmdi zmdi-lock"></i>
+          </div>
+
+          <button type="submit" class="btn btn-primary" name="sign-in">
+            Login
+            <i class="zmdi zmdi-arrow-right"></i>
+          </button>
+          <div style="margin-top: 12px">
+            <a href="register.html" class="btn btn-secondary"
+              >Don't have an account ? Register</a
+            >
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+  <!-- This templates was made by Colorlib (https://colorlib.com) -->
+</html>

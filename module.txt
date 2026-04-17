@@ -1,0 +1,32 @@
+FixMyLaptop (Group) - Aparna & Abhinav
+
+
+ADMIN
+
+
+Login
+Manage Service Centers
+Manage Customer
+Logout
+
+
+Service Centre
+Register
+Login
+Manage Profile
+Manage Services
+Manage Requests
+View Feedbacks
+Logout
+
+
+Customers
+
+
+Register
+Login
+Search Service
+View Service Center Profile
+Request for Service
+Give Feedback
+Logout
